@@ -10,8 +10,8 @@ const sendEmail = (e) => {
 
   emailjs
     .sendForm(
-      "YOUR_SERVICE_ID",
-      "YOUR_TEMPLATE_ID",
+      "service_1s8mvul",
+      "template_29wjb32",
       e.target,
       "Pnve7l9Hxe0xheaNE"
     )
